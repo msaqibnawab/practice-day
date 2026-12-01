@@ -7,3 +7,12 @@ My first Git and GitHub practice repository.
 - GitHub
 - Commits
 - Branches
+
+## My Learning Journey
+- Git and Github
+- HTML5
+- CSS3
+- JavaScript
+- React
+- ...
+- ...
